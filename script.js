@@ -5,3 +5,5 @@ document.querySelectorAll('.cv-item h2').forEach(header => {
     parent.classList.toggle('active');
   });
 });
+
+
